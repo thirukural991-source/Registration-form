@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hotel Reservation Form</title>
+</head>
+<body style="background-color: #f2f2f2; font-family: Arial;">
+
+    <h2 style="text-align:center;">Hotel Reservation Form</h2>
+
+    <form style="width: 400px; margin: auto; padding: 20px; border: 1px solid black; background-color: white;">
+
+        <!-- Name -->
+        <label>Full Name:</label><br>
+        <input type="text" name="name" required><br><br>
+
+        <!-- Email -->
+        <label>Email:</label><br>
+        <input type="email" name="email" required><br><br>
+
+        <!-- Phone -->
+        <label>Phone Number:</label><br>
+        <input type="tel" name="phone" required><br><br>
+
+        <!-- Check-in -->
+        <label>Check-in Date:</label><br>
+        <input type="date" name="checkin" required><br><br>
+
+        <!-- Check-out -->
+        <label>Check-out Date:</label><br>
+        <input type="date" name="checkout" required><br><br>
+
+        <!-- Room Type -->
+        <label>Room Type:</label><br>
+        <select name="room">
+            <option>Single</option>
+            <option>Double</option>
+            <option>Suite</option>
+        </select><br><br>
+
+        <!-- Guests -->
+        <label>Number of Guests:</label><br>
+        <input type="number" name="guests" min="1" max="10"><br><br>
+
+        <!-- Gender -->
+        <label>Gender:</label><br>
+        <input type="radio" name="gender"> Male
+        <input type="radio" name="gender"> Female<br><br>
+
+        <!-- Requests -->
+        <label>Special Requests:</label><br>
+        <textarea name="requests" rows="3"></textarea><br><br>
+
+        <!-- Submit -->
+        <input type="submit" value="Book Now" style="background-color: green; color: white; padding: 5px 10px;">
+
+    </form>
+
+</body>
+</html>
